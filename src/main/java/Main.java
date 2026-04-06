@@ -46,7 +46,7 @@ public class Main {
             if (laptopVenta != null && laptopVenta.puedeVender(3)) {
                 boolean exitoVenta = laptopVenta.reducirStock(3);
                 if (exitoVenta) {
-                    System.out.println("✅ Venta: 3x Laptop → Stock restante: " + laptopVenta.getStock());
+                    System.out.println("Venta: 3x Laptop → Stock restante: " + laptopVenta.getStock());
                 }
             }
 
@@ -54,7 +54,7 @@ public class Main {
             Product audifonosRepo = inventario.buscarPorNombre("Audífonos Sony");
             if (audifonosRepo != null) {
                 audifonosRepo.agregarStock(20);
-                System.out.println("📦 Reposición: 20x Audífonos → Stock: " + audifonosRepo.getStock());
+                System.out.println("Reposición: 20x Audífonos → Stock: " + audifonosRepo.getStock());
             }
 
             // Intentar vender mouse
@@ -62,7 +62,7 @@ public class Main {
             if (mouseVenta != null && mouseVenta.puedeVender(5)) {
                 boolean exitoVenta = mouseVenta.reducirStock(5);
                 if (exitoVenta) {
-                    System.out.println("✅ Venta: 5x Mouse → Stock restante: " + mouseVenta.getStock());
+                    System.out.println("Venta: 5x Mouse → Stock restante: " + mouseVenta.getStock());
                 }
             }
 
@@ -74,7 +74,7 @@ public class Main {
                         p.getNombre(),
                         p.getPrecio(),
                         p.getStock(),
-                        p.tieneStock() ? "✅" : "❌");
+                        p.tieneStock() ? "SI" : "NO");
             }
 
             // Estadísticas finales
@@ -84,7 +84,7 @@ public class Main {
             System.out.println("Productos sin stock: " + inventario.contarConStockBajo(1));
 
         } catch (Exception e) {
-            System.out.println("❌ Error: " + e.getMessage());
+            System.out.println("Error: " + e.getMessage());
         }
     }
 }
